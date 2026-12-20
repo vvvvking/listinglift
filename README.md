@@ -31,7 +31,7 @@ Cross-border sellers know the drill: a product sheet in Chinese or English, then
 3. Fill in product name + details, choose **marketplace** and **tone**; add a photo if you have one.
 4. Click **Generate listing 鈫?*, then copy title / bullets / description / keywords (or copy all / download `.md`).
 
-Cost: a full listing on DeepSeek V4 Pro is typically ~1-2K tokens in and ~1K out 鈥?well under a cent. Using Qwen4-Max with a photo is still only a few cents.
+Cost: a full listing on DeepSeek V4 Using Qwen4-Max with a photo is still only a few cents.
 
 ### Model notes
 
@@ -48,7 +48,7 @@ Prices are NovAI list prices (0% platform markup) 鈥?see https://aiapi-pro.com/
 
 - It writes **drafts**, not final legal or compliance copy. Always check the compliance notes and your marketplace's current policy (prohibited claims, restricted categories, required disclosures).
 - It will not invent certifications, awards, test results or specs 鈥?if the input lacks a material/claim, the copy stays factual. If you need a feature mentioned, add it to the input.
-- It does not translate a whole store or bulk-upload listings (that's Pro/batch roadmap).
+- It does not translate a whole store or bulk-upload listings (that's 
 - Character limits enforced in the prompt are the common ones; platforms change rules 鈥?verify before publishing.
 
 ## Self-host
@@ -64,15 +64,10 @@ python -m http.server 8080
 
 Or place `index.html` on any static host. The browser calls the API directly, so the API must allow cross-origin requests (NovAI's `/v1` does).
 
-## Pricing
+## Free & open source
 
-| Plan | Price | What you get |
-|---|---|---|
-| **Open source** | **$0** forever | Full app, BYOK, self-host; pay only your API provider |
-| **Pro** | **$15 / month** | Batch up to 50 SKUs from a CSV, managed mode (no key setup), brand glossary + saved presets, priority email support (24h) |
-| **Self-host** | $0 + your infra | Clone, fork, embed under MIT |
+All NovAI apps are **free and open source (MIT)**. Bring your own API key (BYOK) or self-host; you only pay your API provider for tokens. There are no plans, subscriptions or hosted/managed service right now — paid plans will only be offered once billing is ready.
 
-To subscribe to Pro or ask a question: **support@aiapi-pro.com** (online subscription checkout is being finalized).
 
 ## Roadmap
 
